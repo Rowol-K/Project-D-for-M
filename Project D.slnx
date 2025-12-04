@@ -6,7 +6,7 @@
   <Folder Name="/솔루션 항목/">
     <File Path="Packet.h" />
   </Folder>
-  <Project Path="GameServer/GameServer.vcxproj" />
-  <Project Path="ServerCore/ServerCore.vcxproj" />
-  <Project Path="TestClient/TestClient.vcxproj" />
+  <Project Path="GameServer/GameServer.vcxproj" Id="5f9a7a06-0f18-4e05-b961-95926433490c" />
+  <Project Path="ServerCore/ServerCore.vcxproj" Id="f3731224-32b6-4666-9bbe-e967056cf7ef" />
+  <Project Path="TestClient/TestClient.vcxproj" Id="1c13312d-d98f-48ff-aaff-12eb13397882" />
 </Solution>
